@@ -1,5 +1,6 @@
 ---
 title: Classical Parking Occupancy Detection
+image: /assets/media/og-parking.png
 domain: Robotics and Computer Vision
 order: 2
 tier: featured

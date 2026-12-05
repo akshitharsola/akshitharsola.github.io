@@ -1,5 +1,6 @@
 ---
 title: "Learning to Pick: Imitation-Learning Strawberry Harvesting"
+image: /assets/media/og-lerobot.png
 domain: Robotics and Computer Vision
 order: 1
 tier: featured

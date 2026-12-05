@@ -1,5 +1,6 @@
 ---
 title: "Freelance: Sensor Data Acquisition and Client Apps"
+image: /assets/media/og-data.png
 domain: Data and Analytics
 order: 1
 tier: featured
